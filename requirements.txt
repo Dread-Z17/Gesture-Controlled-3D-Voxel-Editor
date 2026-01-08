@@ -3,3 +3,39 @@ numpy==1.26.4
 mediapipe==0.10.*
 opencv-python==4.8.*
 
+First of all Install the required libraries with given
+versions only because some python libraries are 
+not compatible with python new versions.
+preferred version is 3.10 for python 
+
+now activate the powershell in vs code by this code :
+python -m venv venv>> venv\Scripts\activate
+
+After this now run voxel_world.py file
+
+(venv) PS F:\Projects\HAND GESTURE 3D VOXEL EDITOR> python voxel_world.py
+
+
+How to place Blocks
+
+✅ “Hand position → X/Z
+✅ Finger gap → HEIGHT
+✅ Pinch → PLACE”
+
+1️ : Open fingers wide first
+Keep thumb and index far apart
+ 
+2:While fingers are open
+Move hand to desired X/Z position
+Watch preview cube go downwards
+
+3: STOP hand movement
+Don’t move hand
+Don’t move fingers
+
+4️:Quick pinch (place)
+Bring fingers together quickly
+
+Do NOT move hand while pinching
+Block will place at the last locked Y
+ 
